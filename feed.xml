@@ -5,7 +5,7 @@
     <link>https://caventraofficial.in/blog/</link>
     <description>Technical insights, software architecture deep-dives, SMB cost guides, and engineering standards from the Caventra digital engineering team.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 20 Nov 2026 16:13:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:59:28 GMT</lastBuildDate>
     <atom:link href="https://caventraofficial.in/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Building Custom AI Web Applications in 2026: Architecture, Tech Stack, APIs &amp; Cost Breakdown</title>
@@ -613,6 +613,14 @@
       <guid isPermaLink="true">https://caventraofficial.in/blog/website-maintenance-retainers-sla-guide/</guid>
       <description>An authoritative engineering blueprint for CEOs, CTOs, and operations leaders on structuring website maintenance retainers and Service Level Agreements (SLAs). Learn how proactive code maintenance, 24/7 uptime monitoring, automated disaster recovery, zero-day security patching, and database optimization prevent revenue loss, sustain Core Web Vitals, and eliminate compounding technical debt—with transparent 2026 pricing benchmarks and contract checklists.</description>
       <category>Hosting &amp; Management</category>
+      <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Web App vs. Progressive Web App (PWA) vs. Native Mobile App: 2026 Architecture, Cost &amp; ROI Guide</title>
+      <link>https://caventraofficial.in/blog/web-app-vs-pwa-vs-native-mobile-app-guide/</link>
+      <guid isPermaLink="true">https://caventraofficial.in/blog/web-app-vs-pwa-vs-native-mobile-app-guide/</guid>
+      <description>A technical and commercial comparison of custom web applications, Progressive Web Apps (PWAs), and native mobile apps in 2026. Covers browser capabilities, iOS Safari and Android hardware limits, App Store fees, 3-year Total Cost of Ownership (TCO) in INR and USD, and when each architecture pays off.</description>
+      <category>Software Engineering &amp; Strategy</category>
       <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
