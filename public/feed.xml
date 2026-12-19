@@ -5,7 +5,7 @@
     <link>https://caventraofficial.in/blog/</link>
     <description>Technical insights, software architecture deep-dives, SMB cost guides, and engineering standards from the Caventra digital engineering team.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:59:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:36:01 GMT</lastBuildDate>
     <atom:link href="https://caventraofficial.in/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Building Custom AI Web Applications in 2026: Architecture, Tech Stack, APIs &amp; Cost Breakdown</title>
@@ -621,6 +621,14 @@
       <guid isPermaLink="true">https://caventraofficial.in/blog/web-app-vs-pwa-vs-native-mobile-app-guide/</guid>
       <description>A technical and commercial comparison of custom web applications, Progressive Web Apps (PWAs), and native mobile apps in 2026. Covers browser capabilities, iOS Safari and Android hardware limits, App Store fees, 3-year Total Cost of Ownership (TCO) in INR and USD, and when each architecture pays off.</description>
       <category>Software Engineering &amp; Strategy</category>
+      <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Webflow &amp; Framer vs. Custom-Coded Websites (2026): 3-Year Cost, Core Web Vitals, SEO &amp; Ownership Guide</title>
+      <link>https://caventraofficial.in/blog/webflow-framer-vs-custom-coded-website-guide/</link>
+      <guid isPermaLink="true">https://caventraofficial.in/blog/webflow-framer-vs-custom-coded-website-guide/</guid>
+      <description>An architectural and commercial comparison of Webflow, Framer, and custom-coded websites in 2026. Evaluates real 3-year Total Cost of Ownership (INR &amp; USD), Core Web Vitals (LCP, INP, CLS), code export lock-in, technical SEO, security headers, and when to migrate to custom engineering.</description>
+      <category>Web Architecture &amp; Strategy</category>
       <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
