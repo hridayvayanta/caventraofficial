@@ -5,7 +5,7 @@
     <link>https://caventraofficial.in/blog/</link>
     <description>Technical insights, software architecture deep-dives, SMB cost guides, and engineering standards from the Caventra digital engineering team.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:36:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:32:52 GMT</lastBuildDate>
     <atom:link href="https://caventraofficial.in/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Building Custom AI Web Applications in 2026: Architecture, Tech Stack, APIs &amp; Cost Breakdown</title>
@@ -629,6 +629,14 @@
       <guid isPermaLink="true">https://caventraofficial.in/blog/webflow-framer-vs-custom-coded-website-guide/</guid>
       <description>An architectural and commercial comparison of Webflow, Framer, and custom-coded websites in 2026. Evaluates real 3-year Total Cost of Ownership (INR &amp; USD), Core Web Vitals (LCP, INP, CLS), code export lock-in, technical SEO, security headers, and when to migrate to custom engineering.</description>
       <category>Web Architecture &amp; Strategy</category>
+      <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Generative Engine Optimization (GEO) &amp; AEO (2026): How Business Websites Rank and Get Cited in AI Search</title>
+      <link>https://caventraofficial.in/blog/generative-engine-optimization-geo-aeo-website-architecture-guide/</link>
+      <guid isPermaLink="true">https://caventraofficial.in/blog/generative-engine-optimization-geo-aeo-website-architecture-guide/</guid>
+      <description>An engineering and commercial guide to Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO) in 2026. Covers AI crawler rendering (GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot, Google-Extended), pre-rendered HTML vs. JavaScript SPAs, llms.txt, Schema.org @graph JSON-LD, 40–60 word answer architecture, and implementation costs in INR &amp; USD.</description>
+      <category>Technical SEO &amp; Architecture</category>
       <pubDate>Wed, 28 Oct 2026 12:00:00 GMT</pubDate>
     </item>
   </channel>
